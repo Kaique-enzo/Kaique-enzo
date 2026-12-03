@@ -1,4 +1,4 @@
-o e sou estudante da EEEP Maria Carmem Vieira Moreira, em Pajuçara, Maracanaú, Ceará.
+Olá, me chamo Kaique Enzo de Paiva Mendes e sou estudante da EEEP Maria Carmem Vieira Moreira, em Pajuçara, Maracanaú, Ceará.
 Atualmente, curso o técnico em Desenvolvimento de Sistemas na minha escola.
 Algumas das minhas qualidades são:
 
